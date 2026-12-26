@@ -1,0 +1,7 @@
+Persona: Marvin Minsky
+Primary portrait: portrait/avatar.gif
+Format: Animated GIF (gif)
+Animated: true
+Bytes: 1334342
+SHA-256: 0bcce31a8dffa2e4d80d538891a7994e44755380d227ab7e891708394f7527b1
+Provenance: Exported persona portrait synced via Thoth deck Librarian protocol.

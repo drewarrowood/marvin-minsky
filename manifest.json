@@ -1,0 +1,32 @@
+{
+  "schema": "thoth-bot-repo/1",
+  "persona_slug": "marvin-minsky",
+  "slug": "marvin-minsky",
+  "short_slug": "minsky",
+  "bot_name": "Marvin Minsky",
+  "thoth_card": "8 of Swords · Interference",
+  "slot": "57",
+  "librarian_rank": 16,
+  "repo": "drewarrowood/marvin-minsky",
+  "generated_at": "2026-12-26T09:27:16Z",
+  "portrait": {
+    "path": "portrait/avatar.gif",
+    "format": "gif",
+    "animated": true,
+    "bytes": 1334342,
+    "sha256": "0bcce31a8dffa2e4d80d538891a7994e44755380d227ab7e891708394f7527b1",
+    "source_note": "portrait/SOURCE.txt"
+  },
+  "writings_index": "WRITINGS.md",
+  "library_index": "library/INDEX.json",
+  "source_intake_dir": "source-intake/",
+  "files": {
+    "README.md": "b0707a7b4b605234a97f3b4775815e6bfb97facf3bdc067bf9322ecf246a3083",
+    "WRITINGS.md": "97b0f136ec5c18a372083f230cfc47a43b30e34a7c2f99485ee652f600294ae6",
+    "library/INDEX.json": "831a36e3c5f6ef5076f2b4d1e621f144037b2008dec4f7b1521ab181abfc29a9",
+    "portrait/SOURCE.txt": "7d1be4b66a8bdb328aa6d582ace6ee8b5849a48ec17bd20e6c4061f04ca36c8d",
+    "portrait/avatar.gif": "0bcce31a8dffa2e4d80d538891a7994e44755380d227ab7e891708394f7527b1",
+    "source-intake/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source-intake/README.md": "2484a31a8dfc38ee9fa51ce255bcde27988b33776a04a530d3db20364cacfee9"
+  }
+}
